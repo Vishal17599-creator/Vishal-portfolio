@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishal Prajapati Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #0e1a2b;
+      color: white;
+      line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Grainy texture overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+      opacity: 0.08;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem;
+      background-color: #152238;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: slideDown 0.6s ease;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #f7c844;
+      text-shadow: 0 0 5px #f7c84488;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f7c844;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(145deg, #1d2e45, #111c2c);
+      animation: fadeIn 1s ease-in;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #f7c844;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 8px #f7c84466;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .hero img {
+      width: 300px;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      animation: float 3s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+
+    .hero img:hover {
+      transform: scale(1.03);
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    section {
+      padding: 3rem 2rem;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: flex-start;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .tabs button {
+      background: #23344c;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 1rem;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .tabs button:hover, .tabs button.active {
+      background: #f7c844;
+      color: #152238;
+      transform: scale(1.05);
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    footer {
+      background: #152238;
+      color: #aaa;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .download-btn {
+      margin-top: 1rem;
+      background: #f7c844;
+      color: #152238;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+      border: none;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 0 15px #f7c84455;
+    }
+
+    .download-btn:hover {
+      background: #ffe68a;
+      transform: scale(1.05);
+    }
+
+    section h2 {
+      color: #f7c844;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 6px #f7c84444;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    section p, section ul {
+      max-width: 800px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Vishal Prajapati</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#clients">Clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hi, I’m Vishal</h1>
+      <p>Creative professional with experience in marketing, presentations, and media content. Let’s connect and create together!</p>
+      <a href="resume.pdf" download><button class="download-btn">Download Resume</button></a>
+    </div>
+    <img src="https://source.unsplash.com/300x400/?creative,person" alt="Vishal's Photo" />
+  </section>
+
+  <section id="portfolio">
+    <h2>My Portfolio</h2>
+    <div class="tabs">
+      <button class="tablink active" onclick="openTab(event, 'photos')">Photoshoots</button>
+      <button class="tablink" onclick="openTab(event, 'videos')">Videos</button>
+      <button class="tablink" onclick="openTab(event, 'presentations')">Presentations</button>
+    </div>
+
+    <div id="photos" class="tab-content active">
+      <p>Photo gallery coming soon...</p>
+    </div>
+
+    <div id="videos" class="tab-content">
+      <p>Video reels and campaigns...</p>
+    </div>
+
+    <div id="presentations" class="tab-content">
+      <p>Decks and pitch materials...</p>
+    </div>
+  </section>
+
+  <section id="clients">
+    <h2>Clients I Handle</h2>
+    <p>Coming soon: Logos and brand names of all key clients</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m Vishal Tarachand Prajapati, a marketing & creative professional. I have managed campaigns for top-tier clients, delivered high-impact visuals and built compelling presentations across platforms.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul>
+      <li>✨ Creative Strategy & Design – AuraKomms</li>
+      <li>✨ Visual Storytelling – Presentations, Reels, and Brand Collateral</li>
+      <li>✨ Client Management & Delivery</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Get in Touch</h2>
+    <p>Email: <a href="mailto:Prajapativishal17@gmail.com">Prajapativishal17@gmail.com</a> | Phone: 9769301788</p>
+    <p><a href="https://www.linkedin.com/in/vishalprajapati17/" target="_blank" style="color:#f7c844;">LinkedIn Profile</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Vishal Prajapati. All rights reserved.
+  </footer>
+
+  <script>
+    function openTab(evt, tabName) {
+      const tabs = document.querySelectorAll('.tab-content');
+      const tablinks = document.querySelectorAll('.tablink');
+
+      tabs.forEach(t => t.classList.remove('active'));
+      tablinks.forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(tabName).classList.add('active');
+      evt.currentTarget.classList.add('active');
+    }
+  </script>
+</body>
+</html>
